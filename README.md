@@ -1,1 +1,0 @@
-# yavar-hesab-android
